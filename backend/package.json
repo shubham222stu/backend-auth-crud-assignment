@@ -1,0 +1,21 @@
+{
+  "name": "dish-management-backend",
+  "version": "1.0.0",
+  "description": "Backend API and WebSocket server for managing dishes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "direct-toggle": "node direct-toggle.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "private": true
+}
